@@ -1,0 +1,30 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .content {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .formGrid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  .statsGrid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr !important;
+  }
+}
